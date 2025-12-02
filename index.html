@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMK Portfolio - Technical Assessment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+   <header>
+    <div class="logo">HMK</div>
+
+    <input type="checkbox" id="menu-toggle" hidden>
+    <label for="menu-toggle" class="menu-icon">☰</label>
+
+    <nav class="nav-bar">
+        <a href="#about" class="active" onclick="document.getElementById('menu-toggle').checked = false;">About</a>
+        <a href="#projects" onclick="document.getElementById('menu-toggle').checked = false;">Projects</a>
+        <a href="#contact" onclick="document.getElementById('menu-toggle').checked = false;">Contact me</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="hire-me-btn">Hire me</button>
+        <div class="avatar">&#128100;</div>
+    </div>
+</header>
+
+
+    <main>
+        <section id="hero" class="dark-section grid-bg">
+            <div class="content-box">
+                <h1>I design and build clean websites</h1>
+                <p>Write anything here something about yourself to showcase what actually you doing or targeting etc.
+                </p>
+                <button class="hire-me-btn gradient-btn">Hire me</button>
+            </div>
+            <div class="sparkle top-right"></div>
+            <div class="sparkle bottom-left"></div>
+            <div class="page-indicator">1/1</div>
+        </section>
+
+        <section id="process" class="dark-section">
+            <div class="tools-bar">
+                <span>Framer</span> *
+                <span>Webflow</span> *
+                <span>Figma</span> *
+                <span>Notion</span> *
+            </div>
+            <h2>My process to design ✨</h2>
+
+            <div class="process-timeline-wrapper">
+                <div class="step-item">
+                    <div class="step-marker">
+                        <div class="step-number">1</div>
+                        <div class="step-icon"></div>
+                    </div>
+                    <div class="step-details">
+                        <h3>Step 1: Product design Research</h3>
+                        <p>This initial step involves a systematic and thorough exploration of the market landscape,
+                            user needs, and existing solutions.</p>
+                        <button class="examples-btn">See Examples</button>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-marker">
+                        <div class="step-number">2</div>
+                        <div class="step-icon"></div>
+                    </div>
+                    <div class="step-details">
+                        <h3>Step 2: UI design in figma</h3>
+                        <p>This initial step involves a systematic and thorough exploration of the market landscape,
+                            user needs, and existing solutions.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-marker">
+                        <div class="step-number">3</div>
+                        <div class="step-icon"></div>
+                    </div>
+                    <div class="step-details">
+                        <h3>Step 3: Development & Launch</h3>
+                        <p>The final phase includes translating the design into functional code and deploying the
+                            product.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="dark-section">
+            <h2>Some Featured Projects ✨</h2>
+
+            <div class="project-vertical-container">
+
+                <div class="project-card-vertical">
+                    <div class="project-image-vertical num-1"></div>
+                    <div class="project-details-vertical">
+                        <div class="project-index-vertical">1</div>
+                        <p class="project-name-vertical">Project Name</p>
+                    </div>
+                </div>
+
+                <div class="project-card-vertical">
+                    <div class="project-image-vertical num-2"></div>
+                    <div class="project-details-vertical">
+                        <div class="project-index-vertical">2</div>
+                        <p class="project-name-vertical">Project Name</p>
+                    </div>
+                </div>
+
+                <div class="project-card-vertical">
+                    <div class="project-image-vertical num-3"></div>
+                    <div class="project-details-vertical">
+                        <div class="project-index-vertical">3</div>
+                        <p class="project-name-vertical">Project Name</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="testimonials" class="dark-section">
+            <h2>Client testimonials ✨</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="avatar-small"></div>
+                        <div>
+                            <p class="client-name">Client Name .</p>
+                            <p class="client-role">Product designer</p>
+                        </div>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <p class="quote-text">s simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                        been the industry's standard dummy text ever since the</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="avatar-small"></div>
+                        <div>
+                            <p class="client-name">Client Name .</p>
+                            <p class="client-role">Product designer</p>
+                        </div>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <p class="quote-text">s simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                        been the industry's standard dummy text ever since the</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="avatar-small"></div>
+                        <div>
+                            <p class="client-name">Client Name .</p>
+                            <p class="client-role">Product designer</p>
+                        </div>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <p class="quote-text">s simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                        been the industry's standard dummy text ever since the</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="card-header">
+                        <div class="avatar-small"></div>
+                        <div>
+                            <p class="client-name">Client Name .</p>
+                            <p class="client-role">Product designer</p>
+                        </div>
+                        <div class="quote-icon">“</div>
+                    </div>
+                    <p class="quote-text">s simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                        been the industry's standard dummy text ever since the</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="dark-section grid-bg">
+            <div class="contact-content">
+                <h2>Have idea about project? ✨</h2>
+                <p>Write anything here something about yourself to showcase what actually you doing or targeting etc.
+                </p>
+                <button class="gradient-btn">Send us a message</button>
+            </div>
+            <div class="sparkle-grid">
+                <div class="sparkle contact-sparkle-1"></div>
+                <div class="sparkle contact-sparkle-2"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">hmk</div>
+        <div class="social-icons">
+            <a href="#" class="social-btn">X</a>
+            <a href="#" class="social-btn">@</a>
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">D</a>
+        </div>
+        <div class="header-actions">
+            <button class="hire-me-btn">Hire me</button>
+            <!-- <div class="avatar">8</div> -->
+            <div class="avatar">&#128100;</div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
